@@ -1,7 +1,7 @@
 {
   "name": "ai-support-engine",
   "version": "1.0.0",
-  "description": "Clasificación inteligente de solicitudes de soporte con un motor basado en reglas y un motor de IA generativa (Ollama).",
+  "description": "Clasificación inteligente de solicitudes de soporte con tres motores: sistema experto por reglas, Machine Learning (TF-IDF + Regresión Logística) e IA generativa (Ollama).",
   "type": "module",
   "main": "src/server.js",
   "engines": {

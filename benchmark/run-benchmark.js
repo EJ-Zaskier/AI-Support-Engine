@@ -1,6 +1,6 @@
 /*
  * Pruebas comparativas: envía cada caso de benchmark/cases.json a POST /api/analyze
- * con ambos modos y compara contra la clasificación de referencia.
+ * con los tres modos y compara contra la clasificación de referencia.
  *
  * Uso:
  *   npm run benchmark                       (levanta la API en un puerto libre)

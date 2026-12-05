@@ -10,11 +10,9 @@ Prototipo funcional de **clasificación inteligente de solicitudes de soporte** 
 
 Los tres clasifican cada solicitud en `ACCESS`, `BUG`, `FEATURE` o `SECURITY`, asignan prioridad `LOW`, `MEDIUM`, `HIGH` o `CRITICAL`, generan una respuesta para el usuario e indican si requiere revisión humana.
 
-## Integrantes
+## Autor
 
-| Nombre | Matrícula |
-|---|---|
-| _(por completar)_ | |
+Proyecto académico individual de **Enrique Julián Gracia López** ([@EJ-Zaskier](https://github.com/EJ-Zaskier)).
 
 ## Requisitos
 
